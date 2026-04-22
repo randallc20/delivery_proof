@@ -1,0 +1,12 @@
+[
+  {"name": "Urban Harvest Eastside Farmers Market", "city": "Houston", "address": "3000 Richmond Ave, Houston, TX 77098", "day": "Saturday"},
+  {"name": "Houston Farmers Market", "city": "Houston", "address": "2520 Airline Dr, Houston, TX 77009", "day": "Saturday"},
+  {"name": "Midtown Farmers Market", "city": "Houston", "address": "2811 Travis St, Houston, TX 77006", "day": "Saturday"},
+  {"name": "Tomball Farmers Market", "city": "Tomball", "address": "310 S Market St, Tomball, TX 77375", "day": "Saturday"},
+  {"name": "Pearland Farmers Market", "city": "Pearland", "address": "3519 Liberty Dr, Pearland, TX 77581", "day": "Saturday"},
+  {"name": "Sugar Land Farmers Market", "city": "Sugar Land", "address": "2277 Austin Pkwy, Sugar Land, TX 77479", "day": "Sunday"},
+  {"name": "The Woodlands Farmers Market", "city": "The Woodlands", "address": "2301 Millbend Dr, The Woodlands, TX 77380", "day": "Saturday"},
+  {"name": "Katy Farmers Market", "city": "Katy", "address": "5760 Franz Rd, Katy, TX 77493", "day": "Saturday"},
+  {"name": "Galveston Island Farmers Market", "city": "Galveston", "address": "2102 Postoffice St, Galveston, TX 77550", "day": "Saturday"},
+  {"name": "Conroe Farmers Market", "city": "Conroe", "address": "105 W Davis St, Conroe, TX 77301", "day": "Saturday"}
+]
