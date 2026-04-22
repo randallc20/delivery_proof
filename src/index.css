@@ -1,0 +1,37 @@
+:root {
+  --bg: #0D1F1A;
+  --bg-card: #122a22;
+  --bg-input: #1a3a2e;
+  --text: #b0c8bc;
+  --text-h: #e0ece6;
+  --accent: #4CAF7D;
+  --amber: #F5A623;
+  --danger: #E05C5C;
+  --neutral: #8A9E97;
+  --border: #1f3d31;
+  --sans: 'DM Sans', system-ui, sans-serif;
+  --mono: 'DM Mono', ui-monospace, Consolas, monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+}
+
+h1, h2, h3, h4 { color: var(--text-h); margin: 0; }
+p { margin: 0 0 4px; }
+
+.mono-num { font-family: var(--mono); font-variant-numeric: tabular-nums; }

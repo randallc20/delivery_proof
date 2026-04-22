@@ -1,0 +1,14 @@
+// Hardcoded business model values
+export const SELLER_SUB_PRICE = 500
+export const FREE_PERIOD_MONTHS = 6
+export const COMMISSION_RATE = 0.025
+export const PLATFORM_FEE = 5
+export const STRIPE_RATE = 0.029
+export const STRIPE_FLAT = 0.30
+export const DOORDASH_PER_DELIVERY = 9
+export const W2_OVERHEAD = 1.15
+export const WEEKS_PER_MONTH = 4.33
+export const WORKING_DAYS_PER_MONTH = 22
+export const LOAD_MINUTES = 45
+export const ADMIN_MINUTES = 20
+export const AVG_DRIVING_SPEED_MPH = 30
